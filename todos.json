@@ -1,0 +1,29 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Project One",
+      "creationDate": "2025-01-24T14:00:00+00:00",
+      "todos": [
+        {
+          "id": "1",
+          "title": "First Todo",
+          "creationDate": "2026-01-24T14:00:00+00:00",
+          "dueDate": "2026-03-24T14:00:00+00:00",
+          "description": "This is just to have some data",
+          "priority": 8,
+          "checklist": [
+            {
+              "name": "Something to check",
+              "state": false
+            },
+            {
+              "name": "Some Other Stuff",
+              "state": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
